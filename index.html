@@ -8,11 +8,13 @@
   <body>
     <input type="text" id="radius" placeholder="Ievadiet rādiusu..." />
     <button id="calc-button">Rēķināt</button>
+    <p id="result">Šeit būs rezultāts</p>
 
     <script>
       // izmantojam camelCase
       let userInput = document.getElementById("radius");
       let button = document.getElementById("calc-button");
+      let result = document.getElementById("result");
 
       button.addEventListener("click", calcCircum);
 
@@ -22,7 +24,8 @@
         const pi = 3.14;
         let c = 2 * pi * radius;
 
-        console.log(c);
+        // console.log(c);
+        result.innerText = c;
       }
     </script>
   </body>
